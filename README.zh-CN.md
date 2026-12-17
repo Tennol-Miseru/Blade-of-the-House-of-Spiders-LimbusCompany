@@ -4,7 +4,7 @@
 
 **破茧而出之蝶**
 
-《Blade of the House of Spiders》把受《Limbus Company》中良秀启发的剑斗带进 Minecraft。合成两把武士刀，与重复你攻击的残像并肩作战，并从联动 Boss 身上继承四种断缘。主手武器决定你的攻击方式；装备第二把刀后，右键的功能也会随之改变。
+《Blade of the House of Spiders》把受《Limbus Company》中良秀启发的剑斗带进 Minecraft。合成两把星刀，并从联动 Boss 身上继承四种断缘。副手装备第二把刀后，右键的功能也会随之改变。
 
 ## 示例图
 
