@@ -19,7 +19,7 @@
   <img src="docs/screenshots/great-trichiliocosm-awakening.jpg" alt="三千大世界：觉醒" width="49%">
   <img src="docs/screenshots/great-trichiliocosm-corrosion.jpg" alt="三千大世界：侵蚀" width="49%">
 </p>
-<p align="center"><sub><strong>三千大世界（Great Trichiliocosm）</strong>——觉醒（左）与侵蚀（右）。</sub></p>
+<p align="center"><sub><strong>三千大世界（Great Trichiliocosm）</strong>——侵蚀（左）与觉醒（右）。</sub></p>
 
 ## 地慧星刀——与残像并肩作战
 
