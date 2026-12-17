@@ -6,6 +6,25 @@
 
 Blade of the House of Spiders brings Ryōshū-inspired sword combat from *Limbus Company* to Minecraft. Craft two katanas, fight alongside afterimages that repeat your attacks, and inherit four techniques from crossover bosses. Your main hand determines how you attack. Equipping the second blade changes what you can do with right-click.
 
+## Gallery
+
+<p align="center">
+  <img src="docs/screenshots/afterimage-strikes.jpg" alt="Afterimages attacking alongside the player" width="49%">
+  <img src="docs/screenshots/dimensional-slash.jpg" alt="Dimensional Slash cutting through the air" width="49%">
+</p>
+<p align="center"><sub>Afterimages join the assault. &nbsp;·&nbsp; Dimensional Slash splits the battlefield into a lattice of light.</sub></p>
+
+<p align="center">
+  <img src="docs/screenshots/great-trichiliocosm.jpg" alt="Great Trichiliocosm red threads across a burning domain" width="49%">
+  <img src="docs/screenshots/red-thread-domain.jpg" alt="Red threads closing in during an E.G.O awakening" width="49%">
+</p>
+<p align="center"><sub>Great Trichiliocosm — red threads seal the burning domain. &nbsp;·&nbsp; Awakening closes in around every target.</sub></p>
+
+<p align="center">
+  <img src="docs/screenshots/close-range-cut.jpg" alt="A close-range cut amid overlapping afterimages" width="49%">
+</p>
+<p align="center"><sub>A close-range cut lands amid overlapping afterimages and prismatic trails.</sub></p>
+
 ## Di Hui Star Blade — Fight alongside your afterimages
 
 Start with Di Hui in your main hand and your other hand empty. Hold left-click to chain three quick cuts into three heavier blows. During the quick cuts, your afterimages attack alongside you. During the heavy cuts, each swing waits for the previous echoes to finish. You can see the delayed hits land as blue slash marks across the target.
