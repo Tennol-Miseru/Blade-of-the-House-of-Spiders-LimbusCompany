@@ -9,21 +9,17 @@ Blade of the House of Spiders brings Ryōshū-inspired sword combat from *Limbus
 ## Gallery
 
 <p align="center">
-  <img src="docs/screenshots/afterimage-strikes.jpg" alt="Afterimages attacking alongside the player" width="49%">
-  <img src="docs/screenshots/dimensional-slash.jpg" alt="Dimensional Slash cutting through the air" width="49%">
+  <img src="docs/screenshots/dimensional-slash-remnant-1.jpg" alt="Dimensional Slash — Remnant: afterimages strike alongside the blade" width="32%">
+  <img src="docs/screenshots/dimensional-slash-remnant-2.jpg" alt="Dimensional Slash — Remnant: close-range cut" width="32%">
+  <img src="docs/screenshots/dimensional-slash-remnant-3.jpg" alt="Dimensional Slash — Remnant: a lattice of light" width="32%">
 </p>
-<p align="center"><sub>Afterimages join the assault. &nbsp;·&nbsp; Dimensional Slash splits the battlefield into a lattice of light.</sub></p>
+<p align="center"><sub><strong>Dimensional Slash — Remnant</strong> — three moments from the attack.</sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/great-trichiliocosm.jpg" alt="Great Trichiliocosm red threads across a burning domain" width="49%">
-  <img src="docs/screenshots/red-thread-domain.jpg" alt="Red threads closing in during an E.G.O awakening" width="49%">
+  <img src="docs/screenshots/great-trichiliocosm-awakening.jpg" alt="Great Trichiliocosm — Awakening" width="49%">
+  <img src="docs/screenshots/great-trichiliocosm-corrosion.jpg" alt="Great Trichiliocosm — Corrosion" width="49%">
 </p>
-<p align="center"><sub>Great Trichiliocosm — red threads seal the burning domain. &nbsp;·&nbsp; Awakening closes in around every target.</sub></p>
-
-<p align="center">
-  <img src="docs/screenshots/close-range-cut.jpg" alt="A close-range cut amid overlapping afterimages" width="49%">
-</p>
-<p align="center"><sub>A close-range cut lands amid overlapping afterimages and prismatic trails.</sub></p>
+<p align="center"><sub><strong>Great Trichiliocosm</strong> — Awakening (left) · Corrosion (right).</sub></p>
 
 ## Di Hui Star Blade — Fight alongside your afterimages
 
