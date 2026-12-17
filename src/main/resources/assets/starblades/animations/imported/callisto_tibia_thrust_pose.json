@@ -1,0 +1,103 @@
+{
+  "source": "Callisto v0.3.25 ActionProfiles.TIBIA_THRUST",
+  "duration_ticks": 14,
+  "channels": "bodyPitch,bodyYaw,bodyRoll,headPitch,headYaw,mainArmPitch,mainArmYaw,mainArmRoll,offArmPitch,offArmYaw,offArmRoll,leadLegPitch,trailLegPitch",
+  "units": "radians",
+  "keyframes": [
+    {
+      "progress": 0.0,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "curve": "SMOOTH"
+    },
+    {
+      "progress": 0.16,
+      "values": [
+        -0.12,
+        0,
+        0.02,
+        -0.04,
+        0,
+        -0.42,
+        0,
+        -0.06,
+        0.24,
+        0,
+        0.08,
+        -0.1,
+        0.12
+      ],
+      "curve": "SNAP_OUT"
+    },
+    {
+      "progress": 0.36,
+      "values": [
+        -0.3,
+        0,
+        0.01,
+        0,
+        0,
+        -0.88,
+        0,
+        -0.02,
+        0.38,
+        0,
+        0.06,
+        -0.18,
+        0.2
+      ],
+      "curve": "WHIP"
+    },
+    {
+      "progress": 0.55,
+      "values": [
+        -0.16,
+        0,
+        0,
+        0,
+        0,
+        -0.18,
+        0,
+        0,
+        0.14,
+        0,
+        0,
+        -0.08,
+        0.1
+      ],
+      "curve": "SNAP_OUT"
+    },
+    {
+      "progress": 1.0,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "curve": "SMOOTH"
+    }
+  ]
+}

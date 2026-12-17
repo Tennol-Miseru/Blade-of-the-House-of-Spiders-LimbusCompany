@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "starblades:item/di_hui_star_blade_icon"
+  }
+}

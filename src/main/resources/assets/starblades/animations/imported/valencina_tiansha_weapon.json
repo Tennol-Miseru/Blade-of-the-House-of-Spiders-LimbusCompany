@@ -1,0 +1,690 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.palermo.dance_1_t1_f2": {
+      "loop": "once",
+      "animation_length": 0.9,
+      "bones": {
+        "grip": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.06563": {
+              "vector": [
+                -19.0,
+                0.0,
+                9.5
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.166872": {
+              "vector": [
+                0.0,
+                -14.0,
+                -9.5
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.279372": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.345": {
+              "vector": [
+                9,
+                13,
+                14
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.42": {
+              "vector": [
+                -28,
+                -28,
+                -32
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4875": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.55": {
+              "vector": [
+                9,
+                -13,
+                -14
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6125": {
+              "vector": [
+                -28,
+                28,
+                32
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.675": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          },
+          "position": {
+            "0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.06563": {
+              "vector": [
+                -0.4,
+                0.3,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.166872": {
+              "vector": [
+                0.45,
+                0.45,
+                0.15
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.3075": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.345": {
+              "vector": [
+                0,
+                0.15,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.42": {
+              "vector": [
+                -0.34,
+                0.42,
+                0.16
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.4875": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.55": {
+              "vector": [
+                0,
+                0.15,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6125": {
+              "vector": [
+                0.34,
+                0.42,
+                0.16
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.675": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.palermo.dance_2_t1_f2": {
+      "loop": "once",
+      "animation_length": 0.95,
+      "bones": {
+        "grip": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.0625": {
+              "vector": [
+                22.8,
+                0.0,
+                -11.4
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.15625": {
+              "vector": [
+                0.0,
+                16.8,
+                11.4
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.24554": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.34375": {
+              "vector": [
+                9,
+                -13,
+                -14
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.40625": {
+              "vector": [
+                -28,
+                28,
+                32
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.48125": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.58541667": {
+              "vector": [
+                9,
+                13,
+                14
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.68958333": {
+              "vector": [
+                -28,
+                -28,
+                -32
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.75625": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          },
+          "position": {
+            "0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.0625": {
+              "vector": [
+                0.4,
+                0.3,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.15625": {
+              "vector": [
+                -0.45,
+                0.45,
+                0.15
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.3125": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.34375": {
+              "vector": [
+                0,
+                0.15,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.40625": {
+              "vector": [
+                0.34,
+                0.42,
+                0.16
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.48125": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.58541667": {
+              "vector": [
+                0,
+                0.15,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.68958333": {
+              "vector": [
+                -0.34,
+                0.42,
+                0.16
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.75625": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.palermo.dance_3_t1_f2": {
+      "loop": "once",
+      "animation_length": 1.0,
+      "bones": {
+        "grip": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.0617": {
+              "vector": [
+                -34.2,
+                0.0,
+                17.1
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.15425": {
+              "vector": [
+                0.0,
+                -25.2,
+                -17.1
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.250868": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.41": {
+              "vector": [
+                9,
+                13,
+                14
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.485": {
+              "vector": [
+                -28,
+                -28,
+                -32
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.55": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6125": {
+              "vector": [
+                9,
+                -13,
+                -14
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.675": {
+              "vector": [
+                -28,
+                28,
+                32
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.745": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          },
+          "position": {
+            "0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.0617": {
+              "vector": [
+                -0.4,
+                0.3,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.15425": {
+              "vector": [
+                0.45,
+                0.45,
+                0.15
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.3725": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.41": {
+              "vector": [
+                0,
+                0.15,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.485": {
+              "vector": [
+                -0.34,
+                0.42,
+                0.16
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.55": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6125": {
+              "vector": [
+                0,
+                0.15,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.675": {
+              "vector": [
+                0.34,
+                0.42,
+                0.16
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.745": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.palermo.dance_4_t1_f2": {
+      "loop": "once",
+      "animation_length": 1.05,
+      "bones": {
+        "grip": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.077275": {
+              "vector": [
+                47.5,
+                0.0,
+                -23.75
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.1931875": {
+              "vector": [
+                0.0,
+                35.0,
+                23.75
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.300015": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.52708333": {
+              "vector": [
+                9,
+                -13,
+                -14
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                -28,
+                28,
+                32
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6625": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.725": {
+              "vector": [
+                9,
+                13,
+                14
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.7875": {
+              "vector": [
+                -28,
+                -28,
+                -32
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.85": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          },
+          "position": {
+            "0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.077275": {
+              "vector": [
+                0.4,
+                0.3,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.1931875": {
+              "vector": [
+                -0.45,
+                0.45,
+                0.15
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.490625": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.52708333": {
+              "vector": [
+                0,
+                0.15,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0.34,
+                0.42,
+                0.16
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6625": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.725": {
+              "vector": [
+                0,
+                0.15,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.7875": {
+              "vector": [
+                -0.34,
+                0.42,
+                0.16
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.85": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    }
+  },
+  "_source": "Valencina v0.1.118 / animations/item/palermo_straight.animation.json; original Palermo straight-blade grip animation tracks for dance_n_t1_f2"
+}

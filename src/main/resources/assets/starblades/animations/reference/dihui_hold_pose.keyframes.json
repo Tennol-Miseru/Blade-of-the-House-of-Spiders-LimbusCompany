@@ -1,0 +1,26 @@
+{
+  "format": "starblades_blockbench_default_hold_pose_v1",
+  "source_project": "Blockbench/reference/space_slash_player_111_hold_pose.bbmodel",
+  "source_animation": "持刀.player.new",
+  "loop": "loop",
+  "duration_seconds": 0.20833,
+  "duration_ticks": 4.1666,
+  "pose_source": "Blockbench model default group transforms; no arm rotation keyframes are authored",
+  "hierarchy": {
+    "right_hand_weapon": "root/waist/body/right_arm/sword",
+    "left_hand_sheath": "root/waist/body/left_arm/sheath"
+  },
+  "default_group_rotations_deg": {
+    "right_arm": [0, 0, 0],
+    "left_arm": [0, 0, 0],
+    "sword": [84.981, -4.98093, -179.56312],
+    "sheath": [-105, 0, 180]
+  },
+  "runtime": {
+    "third_person": "set both PlayerEntityModel arm poses to EMPTY before vanilla setAngles; keep vanilla walk swing",
+    "first_person": "same EMPTY arm pose before the dedicated view-model setAngles",
+    "weapon_models": "use the integrated GeoItem rest transforms; sword and sheath are attached to their respective hand sockets",
+    "tassel": "keep the item's native idle tassel animation",
+    "action_priority": "all active attack/skill poses override this idle hold state"
+  }
+}

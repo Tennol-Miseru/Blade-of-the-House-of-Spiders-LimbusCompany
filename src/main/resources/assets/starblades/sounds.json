@@ -1,0 +1,340 @@
+{
+  "dihui_ring": {
+    "sounds": [
+      "starblades:combat/dihui_ring_1"
+    ]
+  },
+  "dihui_ring_local": {
+    "sounds": [
+      "starblades:combat/dihui_ring_local_1"
+    ]
+  },
+  "sheath_ring": {
+    "sounds": [
+      "starblades:combat/sheath_ring_1"
+    ]
+  },
+  "sheath_ring_local": {
+    "sounds": [
+      "starblades:combat/sheath_ring_local_1"
+    ]
+  },
+  "dihui_heavy": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_1",
+      "starblades:combat/dihui_heavy_2",
+      "starblades:combat/dihui_heavy_3"
+    ]
+  },
+  "dihui_heavy_local": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_local_1",
+      "starblades:combat/dihui_heavy_local_2",
+      "starblades:combat/dihui_heavy_local_3"
+    ]
+  },
+  "dihui_draw": {
+    "sounds": [
+      "starblades:combat/dihui_draw_1"
+    ]
+  },
+  "dihui_draw_local": {
+    "sounds": [
+      "starblades:combat/dihui_draw_local_1"
+    ]
+  },
+  "dihui_charge": {
+    "sounds": [
+      "starblades:combat/dihui_charge_1"
+    ]
+  },
+  "dihui_charge_local": {
+    "sounds": [
+      "starblades:combat/dihui_charge_local_1"
+    ]
+  },
+  "dihui_slash": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_1",
+      "starblades:combat/dihui_heavy_2",
+      "starblades:combat/dihui_heavy_3",
+      "starblades:combat/dihui_light_1",
+      "starblades:combat/dihui_light_2"
+    ]
+  },
+  "dihui_slash_local": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_1_local",
+      "starblades:combat/dihui_heavy_2_local",
+      "starblades:combat/dihui_heavy_3_local",
+      "starblades:combat/dihui_light_1_local",
+      "starblades:combat/dihui_light_2_local"
+    ]
+  },
+  "dimensional_kneel": {
+    "sounds": [
+      "starblades:combat/dimensional_kneel_1"
+    ]
+  },
+  "dimensional_kneel_local": {
+    "sounds": [
+      "starblades:combat/dimensional_kneel_local_1"
+    ]
+  },
+  "dimensional_wait": {
+    "sounds": [
+      "starblades:combat/dimensional_wait_1"
+    ]
+  },
+  "dimensional_wait_local": {
+    "sounds": [
+      "starblades:combat/dimensional_wait_local_1"
+    ]
+  },
+  "dimensional_break": {
+    "sounds": [
+      "starblades:combat/dimensional_break_1",
+      "starblades:combat/dimensional_break_2",
+      "starblades:combat/dimensional_break_3",
+      "starblades:combat/dimensional_break_4"
+    ]
+  },
+  "dimensional_break_local": {
+    "sounds": [
+      "starblades:combat/dimensional_break_local_1",
+      "starblades:combat/dimensional_break_local_2",
+      "starblades:combat/dimensional_break_local_3",
+      "starblades:combat/dimensional_break_local_4"
+    ]
+  },
+  "dihui_thrust": {
+    "sounds": [
+      "starblades:combat/dihui_thrust_1"
+    ]
+  },
+  "dihui_thrust_local": {
+    "sounds": [
+      "starblades:combat/dihui_thrust_local_1"
+    ]
+  },
+  "tiansha_draw": {
+    "sounds": [
+      "starblades:combat/tiansha_draw_1"
+    ]
+  },
+  "tiansha_draw_local": {
+    "sounds": [
+      "starblades:combat/tiansha_draw_local_1"
+    ]
+  },
+  "tiansha_slash": {
+    "sounds": [
+      "starblades:combat/tiansha_slash_1",
+      "starblades:combat/tiansha_slash_2",
+      "starblades:combat/tiansha_slash_3",
+      "starblades:combat/tiansha_slash_4",
+      "starblades:combat/tiansha_slash_5",
+      "starblades:combat/tiansha_slash_6",
+      "starblades:combat/tiansha_slash_7"
+    ]
+  },
+  "tiansha_slash_local": {
+    "sounds": [
+      "starblades:combat/tiansha_slash_local_1",
+      "starblades:combat/tiansha_slash_local_2",
+      "starblades:combat/tiansha_slash_local_3",
+      "starblades:combat/tiansha_slash_local_4",
+      "starblades:combat/tiansha_slash_local_5",
+      "starblades:combat/tiansha_slash_local_6",
+      "starblades:combat/tiansha_slash_local_7"
+    ]
+  },
+  "tiansha_heavy": {
+    "sounds": [
+      "starblades:combat/tiansha_heavy_1",
+      "starblades:combat/tiansha_heavy_2"
+    ]
+  },
+  "tiansha_heavy_local": {
+    "sounds": [
+      "starblades:combat/tiansha_heavy_local_1",
+      "starblades:combat/tiansha_heavy_local_2"
+    ]
+  },
+  "dihui_slash_1": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_1"
+    ]
+  },
+  "dihui_slash_1_local": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_1_local"
+    ]
+  },
+  "dihui_slash_2": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_2"
+    ]
+  },
+  "dihui_slash_2_local": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_2_local"
+    ]
+  },
+  "dihui_slash_3": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_3"
+    ]
+  },
+  "dihui_slash_3_local": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_3_local"
+    ]
+  },
+  "dihui_slash_4": {
+    "sounds": [
+      "starblades:combat/dihui_light_1"
+    ]
+  },
+  "dihui_slash_4_local": {
+    "sounds": [
+      "starblades:combat/dihui_light_1_local"
+    ]
+  },
+  "dihui_heavy_1": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_1"
+    ]
+  },
+  "dihui_heavy_1_local": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_1_local"
+    ]
+  },
+  "dihui_heavy_2": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_2"
+    ]
+  },
+  "dihui_heavy_2_local": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_2_local"
+    ]
+  },
+  "dihui_heavy_3": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_3"
+    ]
+  },
+  "dihui_heavy_3_local": {
+    "sounds": [
+      "starblades:combat/dihui_heavy_3_local"
+    ]
+  },
+  "dihui_light_1": {
+    "sounds": [
+      "starblades:combat/dihui_light_1"
+    ]
+  },
+  "dihui_light_1_local": {
+    "sounds": [
+      "starblades:combat/dihui_light_1_local"
+    ]
+  },
+  "dihui_light_2": {
+    "sounds": [
+      "starblades:combat/dihui_light_2"
+    ]
+  },
+  "dihui_light_2_local": {
+    "sounds": [
+      "starblades:combat/dihui_light_2_local"
+    ]
+  },
+  "dihui_rift": {
+    "sounds": [
+      "starblades:combat/dihui_rift"
+    ]
+  },
+  "dihui_rift_local": {
+    "sounds": [
+      "starblades:combat/dihui_rift_local"
+    ]
+  },
+  "dihui_rift_full": {
+    "sounds": [
+      "starblades:combat/dihui_rift_full"
+    ]
+  },
+  "dihui_rift_full_local": {
+    "sounds": [
+      "starblades:combat/dihui_rift_full_local"
+    ]
+  },
+  "branch_rush": {
+    "sounds": [
+      "starblades:combat/branch_rush"
+    ]
+  },
+  "branch_rush_local": {
+    "sounds": [
+      "starblades:combat/branch_rush_local"
+    ]
+  },
+  "branch_hunt": {
+    "sounds": [
+      "starblades:combat/branch_hunt"
+    ]
+  },
+  "branch_hunt_local": {
+    "sounds": [
+      "starblades:combat/branch_hunt_local"
+    ]
+  },
+  "branch_change": {
+    "sounds": [
+      "starblades:combat/branch_change"
+    ]
+  },
+  "branch_change_local": {
+    "sounds": [
+      "starblades:combat/branch_change_local"
+    ]
+  },
+  "branch_reunion": {
+    "sounds": [
+      "starblades:combat/branch_reunion"
+    ]
+  },
+  "branch_reunion_local": {
+    "sounds": [
+      "starblades:combat/branch_reunion_local"
+    ]
+  },
+  "branch_wave": {
+    "sounds": [
+      "starblades:combat/branch_wave"
+    ]
+  },
+  "branch_wave_local": {
+    "sounds": [
+      "starblades:combat/branch_wave_local"
+    ]
+  },
+  "branch_music2": {
+    "sounds": [
+      {
+        "name": "starblades:combat/branch_music2",
+        "stream": true
+      }
+    ]
+  },
+  "branch_music4": {
+    "sounds": [
+      {
+        "name": "starblades:combat/branch_music4",
+        "stream": true
+      }
+    ]
+  }
+}

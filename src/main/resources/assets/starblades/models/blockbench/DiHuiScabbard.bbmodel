@@ -1,0 +1,1119 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "地慧星刀鞘",
+  "resolution": {
+    "width": 16,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "dihui_saya_0",
+      "from": [
+        7.15,
+        0.5,
+        7.0
+      ],
+      "to": [
+        9.05,
+        6.0,
+        9.0
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "1b176f88-f8f5-42c3-98b8-0721ffbd9d05",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_1",
+      "from": [
+        7.0,
+        5.5,
+        7.0
+      ],
+      "to": [
+        8.9,
+        11.0,
+        9.0
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "8b140029-84b1-4030-9c5f-c643358113f9",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_2",
+      "from": [
+        6.82,
+        10.5,
+        7.0
+      ],
+      "to": [
+        8.72,
+        16.0,
+        9.0
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "c157515c-bd0a-44ad-b879-fbf0fd1078a8",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_3",
+      "from": [
+        6.72,
+        15.5,
+        7.0
+      ],
+      "to": [
+        8.62,
+        21.0,
+        9.0
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "21d967fb-9365-49d1-8ff7-f9baecca9a14",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_4",
+      "from": [
+        6.86,
+        20.5,
+        7.0
+      ],
+      "to": [
+        8.76,
+        25.5,
+        9.0
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "2ff44487-06d0-484a-89ba-63a53aa397ae",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_5",
+      "from": [
+        7.05,
+        25.0,
+        7.0
+      ],
+      "to": [
+        8.95,
+        28.5,
+        9.0
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "28e61195-085d-46cd-807e-82abd95b9375",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_6",
+      "from": [
+        6.65,
+        27.0,
+        6.65
+      ],
+      "to": [
+        9.35,
+        29.3,
+        9.35
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "5d3f6a6f-adf5-4f35-adfb-3cabec493e40",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_7",
+      "from": [
+        6.8,
+        8.0,
+        6.8
+      ],
+      "to": [
+        9.2,
+        8.7,
+        9.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "246f0dcc-561b-4eed-83a6-ba3bcb262019",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_8",
+      "from": [
+        6.8,
+        18.0,
+        6.8
+      ],
+      "to": [
+        9.2,
+        18.7,
+        9.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "a7c8f248-b215-49ec-b1d4-037db7b6f23f",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_9",
+      "from": [
+        6.8,
+        25.0,
+        6.8
+      ],
+      "to": [
+        9.2,
+        25.7,
+        9.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "aa44188e-2481-497c-b98a-0fc6749d3870",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_10",
+      "from": [
+        5.8,
+        28.4,
+        6.2
+      ],
+      "to": [
+        10.2,
+        29.1,
+        9.8
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "e07552fc-b66c-41d5-8be2-92ae6f7eee6b",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_11",
+      "from": [
+        7.15,
+        29.0,
+        7.1
+      ],
+      "to": [
+        8.85,
+        34.0,
+        8.9
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "ee6b5790-4e65-4838-9b18-38f3a2fd2bc7",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "dihui_saya_12",
+      "from": [
+        6.85,
+        33.2,
+        6.8
+      ],
+      "to": [
+        9.15,
+        34.2,
+        9.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "fbf408f0-95bb-423f-9144-c3819f63fde6",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "scabbard_loaded",
+      "uuid": "f2467433-3225-47d8-98f8-dbd343c393f9",
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "children": [
+        "1b176f88-f8f5-42c3-98b8-0721ffbd9d05",
+        "8b140029-84b1-4030-9c5f-c643358113f9",
+        "c157515c-bd0a-44ad-b879-fbf0fd1078a8",
+        "21d967fb-9365-49d1-8ff7-f9baecca9a14",
+        "2ff44487-06d0-484a-89ba-63a53aa397ae",
+        "28e61195-085d-46cd-807e-82abd95b9375",
+        "5d3f6a6f-adf5-4f35-adfb-3cabec493e40",
+        "246f0dcc-561b-4eed-83a6-ba3bcb262019",
+        "a7c8f248-b215-49ec-b1d4-037db7b6f23f",
+        "aa44188e-2481-497c-b98a-0fc6749d3870",
+        "e07552fc-b66c-41d5-8be2-92ae6f7eee6b",
+        "ee6b5790-4e65-4838-9b18-38f3a2fd2bc7",
+        "fbf408f0-95bb-423f-9144-c3819f63fde6"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "id": "0",
+      "name": "di_hui_scabbard.png",
+      "uuid": "2a49154a-e4c3-4022-b259-7c0677586584",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAABACAYAAAATffeWAAABG0lEQVR4nGNkwAF4BNX+I/O/vL/FiE0dCy4DnMzKUfibdiZjVYfV1FEXMDA0znrwH5t4fZoChnoUgaWbLmLViA6i/fTh+jC8cOcFP17NKhIfUfgYBqArIASYSFKNBWAEipF7K95wOLezGkUPxS7AasCtUwsZ/IOjGW6dWsjgaJjI8OjKRoZbpxYSbwAymDnTgXQXkAJoa0B6+gHKXUDIELwGEApAolwwc6YDQ3zsBvINSE8/wLBwcQD5BhACBGOB4oQ0GguEwWgsjMYCQQNGY2E0FmBgGMQCRS6YOdOBsmiEGUKRAYTAIDeA4kYWXWIBo7VOqNeC3FshygWEANZeG65uD7beDNZeGy5voDufgYHW6eDOC36CvTiKAQDI8IgFUu39ogAAAABJRU5ErkJggg==",
+      "width": 16,
+      "height": 64,
+      "mode": "bitmap",
+      "saved": true,
+      "visible": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/generated", "textures": {"layer0": "starblades:item/three_thousand_worlds"}, "overrides": [{"predicate": {"starblades:corrosion": 1}, "model": "starblades:item/corrosion"}]}

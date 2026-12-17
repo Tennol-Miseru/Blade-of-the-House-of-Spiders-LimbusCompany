@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "天杀星刀鞘",
+  "resolution": {
+    "width": 16,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "tian_saya_0",
+      "from": [
+        7.05,
+        0.5,
+        7.0
+      ],
+      "to": [
+        8.95,
+        28.5,
+        9.0
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "539468e3-be33-4bd0-bbbd-c64a3c5db1f1",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tian_saya_1",
+      "from": [
+        6.65,
+        27.0,
+        6.65
+      ],
+      "to": [
+        9.35,
+        29.3,
+        9.35
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "c5d83543-a271-419a-9bce-24e9ce38334e",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tian_saya_2",
+      "from": [
+        6.8,
+        8.0,
+        6.8
+      ],
+      "to": [
+        9.2,
+        8.7,
+        9.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "62187870-3bfd-4802-92f6-8ea4d0eefbbd",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tian_saya_3",
+      "from": [
+        6.8,
+        18.0,
+        6.8
+      ],
+      "to": [
+        9.2,
+        18.7,
+        9.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "e1329cde-2f38-405c-9c45-1a64d3636bce",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tian_saya_4",
+      "from": [
+        6.8,
+        25.0,
+        6.8
+      ],
+      "to": [
+        9.2,
+        25.7,
+        9.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "11caf3bc-6889-4a24-8efc-2925738194bd",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tian_saya_5",
+      "from": [
+        5.8,
+        28.4,
+        6.2
+      ],
+      "to": [
+        10.2,
+        29.1,
+        9.8
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "1c9c3738-6c58-44a8-b6f4-02643f8ff19d",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tian_saya_6",
+      "from": [
+        7.15,
+        29.0,
+        7.1
+      ],
+      "to": [
+        8.85,
+        34.0,
+        8.9
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "ec23c2a6-3bd6-423d-92d5-d348dbec343b",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tian_saya_7",
+      "from": [
+        6.85,
+        33.2,
+        6.8
+      ],
+      "to": [
+        9.15,
+        34.2,
+        9.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "0571470d-a20b-491b-adf7-faa7589b6764",
+      "type": "cube",
+      "box_uv": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            64
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "scabbard_loaded",
+      "uuid": "28461c5f-67e7-471b-8e55-8bfb22ce2719",
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "children": [
+        "539468e3-be33-4bd0-bbbd-c64a3c5db1f1",
+        "c5d83543-a271-419a-9bce-24e9ce38334e",
+        "62187870-3bfd-4802-92f6-8ea4d0eefbbd",
+        "e1329cde-2f38-405c-9c45-1a64d3636bce",
+        "11caf3bc-6889-4a24-8efc-2925738194bd",
+        "1c9c3738-6c58-44a8-b6f4-02643f8ff19d",
+        "ec23c2a6-3bd6-423d-92d5-d348dbec343b",
+        "0571470d-a20b-491b-adf7-faa7589b6764"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "id": "0",
+      "name": "tian_sha_scabbard.png",
+      "uuid": "a72ead7b-025c-4ba6-bfd9-607533b3f7c5",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAABACAYAAAATffeWAAABA0lEQVR4nGNkwAEE+IT/I/M/fHrLiE0dCy4DGmXkUfj5195iVYfV1FEXMDCcmhP3H5u4WcoiDPUoAtv6A7FqRAdehevh+jC8IMLLi1fzm8+fUfgYBqArIASYSFKNBWAESomaDt5w6Ll1BUUPxS7AasCcF88ZwsqMGOa8eM6QJCHDsP7dG4Y5L54TbwAysLpwmnQXkAJoa8AxA9MBdoHVhdMEXTEEAnGIp4PRWKCCCyg2YDQWqOACig0YjQUquIBiA0ZjgQouoNgAqsTCEA8Dig2guJFFl1jAaK0T6rUg91aIcgEhgLXXhqvbg603g7XXhssb6M5nYKB1OhDh5SXYi6MYAACN8WmuSlKNKQAAAABJRU5ErkJggg==",
+      "width": 16,
+      "height": 64,
+      "mode": "bitmap",
+      "saved": true,
+      "visible": true
+    }
+  ]
+}

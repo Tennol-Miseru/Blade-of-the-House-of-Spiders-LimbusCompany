@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "starblades",
+  "version": "${version}",
+  "name": "Blade of the House of Spiders-LimbusCompany",
+  "description": "A Butterfly Emerges from Its Cocoon",
+  "authors": [
+    "Tennol_Miseru"
+  ],
+  "contact": {},
+  "license": "LicenseRef-All-Rights-Reserved",
+  "environment": "*",
+  "mixins": [
+    "starblades.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "com.miseru.starblades.StarBladesMod"
+    ],
+    "client": [
+      "com.miseru.starblades.StarBladesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": ">=0.116.2",
+    "geckolib": ">=4.9.3"
+  },
+  "icon": "assets/starblades/icon.png"
+}

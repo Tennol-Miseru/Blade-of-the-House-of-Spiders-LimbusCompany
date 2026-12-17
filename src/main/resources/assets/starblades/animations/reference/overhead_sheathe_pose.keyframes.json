@@ -1,0 +1,651 @@
+{
+  "format": "starblades_blockbench_animation_v3",
+  "source_project": "space_slash_player_preview.bbmodel",
+  "source_animation": "animation.player.overhead_sheathe_action",
+  "loop": "once",
+  "target_minecraft": "1.21.1 Fabric / GeckoLib 4.9.3",
+  "duration_seconds": 1.5,
+  "duration_ticks": 30.0,
+  "sheath_click_time_sec": 0.75,
+  "coordinate_mapping": {
+    "blockbench_geckolib": "+Y up, -Z forward, +X left; weapon GeoBones use these native axes",
+    "java_modelpart_radians": "pitch=-rad(bb_rx), yaw=+rad(bb_ry), roll=-rad(bb_rz)",
+    "position": "Blockbench model pixels; body root offset is applied to ModelPart pivot, weapon offsets to GeoBone position"
+  },
+  "keyframes_by_bone": {
+    "body (and root translation)": [
+      {
+        "time_sec": 0.0,
+        "tick": 0.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.35,
+        "tick": 7.0,
+        "bb_deg": [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          0.03490658503988659,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.75,
+        "tick": 15.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          -0.2,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.1,
+        "tick": 22.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.5,
+        "tick": 30.0,
+        "bb_deg": [
+          0.0,
+          -4.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          -0.06981317007977318,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      }
+    ],
+    "head": [
+      {
+        "time_sec": 0.0,
+        "tick": 0.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.35,
+        "tick": 7.0,
+        "bb_deg": [
+          4.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.06981317007977318,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.75,
+        "tick": 15.0,
+        "bb_deg": [
+          6.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.10471975511965978,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.1,
+        "tick": 22.0,
+        "bb_deg": [
+          6.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.10471975511965978,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.5,
+        "tick": 30.0,
+        "bb_deg": [
+          2.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.03490658503988659,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      }
+    ],
+    "rightArm": [
+      {
+        "time_sec": 0.0,
+        "tick": 0.0,
+        "bb_deg": [
+          35.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.6108652381980153,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.35,
+        "tick": 7.0,
+        "bb_deg": [
+          143.0,
+          42.0,
+          38.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -2.4958208303518914,
+          0.7330382858376184,
+          -0.6632251157578453
+        ],
+        "bb_pos": [
+          0.0,
+          4.4,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.75,
+        "tick": 15.0,
+        "bb_deg": [
+          157.0,
+          6.0,
+          13.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -2.7401669256310974,
+          0.10471975511965978,
+          -0.22689280275926285
+        ],
+        "bb_pos": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "interpolation": "linear"
+      },
+      {
+        "time_sec": 1.1,
+        "tick": 22.0,
+        "bb_deg": [
+          151.0,
+          3.0,
+          10.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -2.6354471705114375,
+          0.05235987755982989,
+          -0.17453292519943295
+        ],
+        "bb_pos": [
+          0.0,
+          3.4,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.5,
+        "tick": 30.0,
+        "bb_deg": [
+          12.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.20943951023931956,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      }
+    ],
+    "leftArm": [
+      {
+        "time_sec": 0.0,
+        "tick": 0.0,
+        "bb_deg": [
+          30.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.5235987755982988,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.35,
+        "tick": 7.0,
+        "bb_deg": [
+          141.0,
+          -40.0,
+          -38.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -2.4609142453120048,
+          -0.6981317007977318,
+          0.6632251157578453
+        ],
+        "bb_pos": [
+          0.0,
+          4.4,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.75,
+        "tick": 15.0,
+        "bb_deg": [
+          155.0,
+          -12.0,
+          -13.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -2.705260340591211,
+          -0.20943951023931956,
+          0.22689280275926285
+        ],
+        "bb_pos": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "interpolation": "linear"
+      },
+      {
+        "time_sec": 1.1,
+        "tick": 22.0,
+        "bb_deg": [
+          148.0,
+          -9.0,
+          -10.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -2.5830872929516078,
+          -0.15707963267948966,
+          0.17453292519943295
+        ],
+        "bb_pos": [
+          0.0,
+          3.4,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.5,
+        "tick": 30.0,
+        "bb_deg": [
+          10.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.17453292519943295,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      }
+    ],
+    "rightLeg": [
+      {
+        "time_sec": 0.0,
+        "tick": 0.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          -0.03490658503988659
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.75,
+        "tick": 15.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          -0.03490658503988659
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.5,
+        "tick": 30.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          -0.03490658503988659
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      }
+    ],
+    "leftLeg": [
+      {
+        "time_sec": 0.0,
+        "tick": 0.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          0.03490658503988659
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.75,
+        "tick": 15.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          0.03490658503988659
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.5,
+        "tick": 30.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          0.03490658503988659
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      }
+    ],
+    "tassel": [
+      {
+        "time_sec": 0.0,
+        "tick": 0.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          -3.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          0.05235987755982989
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.35,
+        "tick": 7.0,
+        "bb_deg": [
+          -85.0,
+          0.0,
+          0.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          1.4835298641951802,
+          0.0,
+          -0.0
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 0.75,
+        "tick": 15.0,
+        "bb_deg": [
+          -90.0,
+          0.0,
+          4.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          1.5707963267948966,
+          0.0,
+          -0.06981317007977318
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.1,
+        "tick": 22.0,
+        "bb_deg": [
+          -90.0,
+          0.0,
+          -4.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          1.5707963267948966,
+          0.0,
+          0.06981317007977318
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      },
+      {
+        "time_sec": 1.5,
+        "tick": 30.0,
+        "bb_deg": [
+          0.0,
+          0.0,
+          -3.0
+        ],
+        "java_rad_pitch_yaw_roll": [
+          -0.0,
+          0.0,
+          0.05235987755982989
+        ],
+        "bb_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interpolation": "catmullrom"
+      }
+    ]
+  }
+}

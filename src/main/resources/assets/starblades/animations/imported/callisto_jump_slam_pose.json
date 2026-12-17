@@ -1,0 +1,137 @@
+{
+  "format": "starblades_callisto_action_pose_v1",
+  "_source": "Callisto v0.3.25 / src/main/java/com/miseru/callisto/animation/ActionProfiles.java / ActionId.TIBIA_JUMP_SLAM",
+  "duration_ticks": 48,
+  "value_units": "radians",
+  "channels": [
+    "bodyPitch",
+    "bodyYaw",
+    "bodyRoll",
+    "headPitch",
+    "headYaw",
+    "mainArmPitch",
+    "mainArmYaw",
+    "mainArmRoll",
+    "offArmPitch",
+    "offArmYaw",
+    "offArmRoll",
+    "leadLegPitch",
+    "trailLegPitch"
+  ],
+  "keyframes": [
+    {
+      "progress": 0.0,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "curve": "SMOOTH"
+    },
+    {
+      "progress": 0.12,
+      "values": [
+        -0.12,
+        -0.06,
+        0.02,
+        -0.08,
+        0,
+        -0.82,
+        0.1,
+        -0.3,
+        -0.22,
+        -0.06,
+        0.18,
+        0.2,
+        -0.16
+      ],
+      "curve": "SNAP_OUT"
+    },
+    {
+      "progress": 0.26,
+      "values": [
+        -0.08,
+        0.02,
+        0,
+        -0.04,
+        0,
+        -0.58,
+        0.02,
+        -0.38,
+        -0.18,
+        0.08,
+        -0.1,
+        -0.2,
+        0.24
+      ],
+      "curve": "SMOOTH"
+    },
+    {
+      "progress": 0.4,
+      "values": [
+        0.26,
+        0.06,
+        -0.04,
+        0.02,
+        0,
+        0.88,
+        -0.1,
+        -0.48,
+        0.44,
+        -0.2,
+        -0.42,
+        0.18,
+        0.18
+      ],
+      "curve": "SNAP_OUT"
+    },
+    {
+      "progress": 0.56,
+      "values": [
+        0.18,
+        0.02,
+        0,
+        0,
+        0,
+        0.6,
+        -0.04,
+        -0.26,
+        0.26,
+        -0.12,
+        -0.22,
+        0.1,
+        0.1
+      ],
+      "curve": "SMOOTH"
+    },
+    {
+      "progress": 1.0,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "curve": "SMOOTH"
+    }
+  ]
+}

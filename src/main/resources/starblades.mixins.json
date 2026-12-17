@@ -1,0 +1,37 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.miseru.starblades.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "starblades.refmap.json",
+  "priority": 2000,
+  "mixins": [
+    "TianshaTenacityBypassMixin",
+    "SpiderNestDamageMixin",
+    "DimensionalSuspensionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "client.TextErosionMixin",
+    "client.TitleErosionMixin",
+    "client.HotbarErosionMixin",
+    "client.AirSlashMixin",
+    "client.BladeInputMixin",
+    "client.BladeLookMixin",
+    "client.InventoryErosionMixin",
+    "client.ModelPredicateInvoker",
+    "client.TianshaCameraMixin",
+    "client.SingleBladeHeldItemMixin",
+    "client.SingleBladeFirstPersonMixin",
+    "client.DihuiPlayerPoseMixin",
+    "client.KneeFaces",
+    "client.ThrustRootMixin",
+    "client.ThrustKneeMixin",
+    "client.DimensionalSkylightMixin",
+    "client.DimensionalFogMixin",
+    "client.EgoDaylightMixin",
+    "client.EgoMusicMixin"
+  ]
+}
