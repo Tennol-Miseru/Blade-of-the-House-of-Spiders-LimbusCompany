@@ -19,7 +19,7 @@ Blade of the House of Spiders brings Ryōshū-inspired sword combat from *Limbus
   <img src="docs/screenshots/great-trichiliocosm-awakening.jpg" alt="Great Trichiliocosm — Awakening" width="49%">
   <img src="docs/screenshots/great-trichiliocosm-corrosion.jpg" alt="Great Trichiliocosm — Corrosion" width="49%">
 </p>
-<p align="center"><sub><strong>Great Trichiliocosm</strong> — Awakening (left) · Corrosion (right).</sub></p>
+<p align="center"><sub><strong>Great Trichiliocosm</strong> — Corrosion (left) · Awakening (right).</sub></p>
 
 ## Di Hui Star Blade — Fight alongside your afterimages
 
